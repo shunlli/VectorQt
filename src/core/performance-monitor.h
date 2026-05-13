@@ -11,7 +11,7 @@
 #include <QDateTime>
 #include <QStandardPaths>
 #include <QDir>
-#include <QStringConverter>
+// #include <QStringConverter>
 
 /**
  * 性能监控和分析工具

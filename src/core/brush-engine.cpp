@@ -575,7 +575,7 @@ QPointF BrushEngine::applyGaussianSmoothing(const QVector<BrushPoint>& points, i
 
 QColor BrushEngine::applyColorVariation(const QColor& baseColor, const BrushPoint& point) const
 {
-    float h, s, v, a;
+    double h, s, v, a;
     baseColor.getHsvF(&h, &s, &v, &a);
     
     // 色调变化

@@ -1,6 +1,7 @@
 #include <QGraphicsScene>
 #include <QBrush>
 #include <QPen>
+#include <QDebug>
 #include "transform-handle.h"
 #include "../ui/drawingscene.h"
 #include "../ui/drawingview.h"

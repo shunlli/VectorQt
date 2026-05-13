@@ -5,6 +5,7 @@
 #include <QPointF>
 #include <QLineF>
 #include <QDebug>
+#include <QtMath>
 
 /**
  * @brief 贝塞尔曲线节点类型枚举

@@ -1,6 +1,7 @@
 #include <QTabWidget>
 #include <QVBoxLayout>
 #include <QIcon>
+#include <QDebug>
 #include "tabbed-property-panel.h"
 #include "propertypanel.h"
 #include "layer-panel.h"

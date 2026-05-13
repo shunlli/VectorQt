@@ -5,6 +5,7 @@
 #include <QPainterPath>
 #include <QList>
 #include <QPointF>
+#include <QtMath>
 
 class DrawingPath;
 

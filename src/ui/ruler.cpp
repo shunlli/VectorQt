@@ -390,7 +390,7 @@ void Ruler::mousePressEvent(QMouseEvent *event)
     
     // 🌟 点击标尺创建参考线
     if (m_view && event->button() == Qt::LeftButton) {
-        QPointF rulerPos = event->position();
+        QPointF rulerPos = event->pos();
         QPointF scenePos;
         
         if (m_orientation == Horizontal) {
@@ -421,7 +421,7 @@ void Ruler::contextMenuEvent(QContextMenuEvent *event)
     m_contextMenu->exec(event->globalPos());
 }
 
-void Ruler::enterEvent(QEnterEvent *event)
+void Ruler::enterEvent(QEvent *event)
 {
     Q_UNUSED(event)
     m_hovered = true;

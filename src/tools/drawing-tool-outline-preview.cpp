@@ -3,6 +3,8 @@
 #include <QGraphicsSceneMouseEvent>
 #include <QGraphicsSceneHoverEvent>
 #include <QTimer>
+#include <QtMath>
+#include <QDebug>
 #include "drawing-tool-outline-preview.h"
 #include "transform-handle.h"
 #include "../ui/drawingview.h"

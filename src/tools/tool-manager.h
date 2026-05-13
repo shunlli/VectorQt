@@ -47,6 +47,11 @@ enum class ToolType {
     Unknown           // 未知工具
 };
 
+// 为 ToolType 提供哈希函数，使其可以作为 QHash 的键
+inline uint qHash(ToolType key, uint seed = 0) {
+    return qHash(static_cast<int>(key), seed);
+}
+
 /**
  * 工具管理器 - 负责工具的注册、切换和生命周期管理
  * 解耦工具切换逻辑，提供统一的工具管理接口

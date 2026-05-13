@@ -76,19 +76,19 @@ private:
     QString getItemPath(QTreeWidgetItem *item) const;
     QTreeWidgetItem* findItemByPath(const QString &path) const;
     
-    DrawingScene *m_scene;
-    LayerManager *m_layerManager;
-    QTreeWidget *m_layerTree;
-    QLabel *m_layerCountLabel;
-    ObjectTreeModel *m_objectTreeModel;
+    DrawingScene *m_scene{nullptr};
+    LayerManager *m_layerManager{nullptr};
+    QTreeWidget *m_layerTree{nullptr};
+    QLabel *m_layerCountLabel{nullptr};
+    ObjectTreeModel *m_objectTreeModel{nullptr};
     
     // 工具栏按钮
-    QAction *m_addLayerAction;
-    QAction *m_deleteLayerAction;
-    QAction *m_moveUpAction;
-    QAction *m_moveDownAction;
-    QAction *m_duplicateAction;
-    QAction *m_mergeAction;
+    QAction *m_addLayerAction{nullptr};
+    QAction *m_deleteLayerAction{nullptr};
+    QAction *m_moveUpAction{nullptr};
+    QAction *m_moveDownAction{nullptr};
+    QAction *m_duplicateAction{nullptr};
+    QAction *m_mergeAction{nullptr};
 };
 
 #endif // LAYER_PANEL_H

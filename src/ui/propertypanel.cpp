@@ -3,6 +3,7 @@
 #include <QFrame>
 #include <QScrollArea>
 #include <QtMath>
+#include <QDebug>
 #include "propertypanel.h"
 #include "drawingscene.h"
 #include "../core/drawing-shape.h"

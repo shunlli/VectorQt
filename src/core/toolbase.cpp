@@ -1,6 +1,7 @@
 #include <QMouseEvent>
 #include <QKeyEvent>
 #include <QPen>
+#include <QDebug>
 #include <QBrush>
 #include "toolbase.h"
 #include "drawing-shape.h"

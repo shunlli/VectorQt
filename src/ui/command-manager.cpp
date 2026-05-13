@@ -1,5 +1,6 @@
 #include <QGraphicsItem>
 #include <QDataStream>
+#include <QDebug>
 #include "command-manager.h"
 #include "drawingscene.h"
 #include "../core/drawing-shape.h"

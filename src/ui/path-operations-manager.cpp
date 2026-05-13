@@ -2,6 +2,8 @@
 #include <QMenu>
 #include <QDataStream>
 #include <cmath>
+#include <QtMath>
+#include <QDebug>
 #include "path-operations-manager.h"
 #include "mainwindow.h"
 #include "drawingscene.h"

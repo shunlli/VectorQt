@@ -12,6 +12,10 @@
 #include <QDomElement>
 #include <QRandomGenerator>
 #include <QDateTime>
+#include <QtMath>
+
+// 声明 QPainterPath 为元类型，使其可以在 QVariant 中使用
+Q_DECLARE_METATYPE(QPainterPath)
 
 #include "drawing-shape.h"
 #include "drawing-document.h"

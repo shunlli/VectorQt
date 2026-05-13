@@ -2,6 +2,7 @@
 #include <QApplication>
 #include <QMimeData>
 #include <QRectF>
+#include <QDebug>
 #include <QByteArray>
 #include <QDataStream>
 #include <algorithm>

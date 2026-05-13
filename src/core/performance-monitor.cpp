@@ -212,7 +212,8 @@ bool PerformanceMonitor::exportReport(const QString& filename) const
     }
     
     QTextStream out(&file);
-    out.setEncoding(QStringConverter::Utf8);
+    // out.setEncoding(QStringConverter::Utf8);
+    out.setCodec("UTF-8"); // 或者使用 "UTF-8"、"GBK" 等编码名称
     
     PerformanceReport report = generateReport();
     

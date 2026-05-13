@@ -1,4 +1,5 @@
 #include <QtMath>
+#include <QDebug>
 #include "snap-manager.h"
 #include "drawingscene.h"
 #include "../core/drawing-shape.h"

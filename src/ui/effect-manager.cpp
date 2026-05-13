@@ -1,5 +1,6 @@
 #include <QGraphicsBlurEffect>
 #include <QGraphicsDropShadowEffect>
+#include <QDebug>
 #include "effect-manager.h"
 #include "mainwindow.h"
 #include "drawingscene.h"

@@ -16,6 +16,7 @@
 #include <QDomElement>
 #include <QVariant>
 #include <memory>
+#include <qmath.h>
 #include "smart-render-manager.h"
 
 // Marker渲染数据结构

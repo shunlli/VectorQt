@@ -59,17 +59,17 @@ signals:
     
 private:
     // 面板引用
-    PropertyPanel *m_propertiesPanel;
-    LayerPanel *m_layersPanel;
-    ToolsPanel *m_toolsPanel;
-    ObjectTreeView *m_objectTreeView;
-    PageSettingsPanel *m_pageSettingsPanel;
-    PerformancePanelTab *m_performancePanelTab;
+    PropertyPanel *m_propertiesPanel{nullptr};
+    LayerPanel *m_layersPanel{nullptr};
+    ToolsPanel *m_toolsPanel{nullptr};
+    ObjectTreeView *m_objectTreeView{nullptr};
+    PageSettingsPanel *m_pageSettingsPanel{nullptr};
+    PerformancePanelTab *m_performancePanelTab{nullptr};
     
     // 场景引用
-    DrawingScene *m_scene;
-    DrawingView *m_view;
-    LayerManager *m_layerManager;
+    DrawingScene *m_scene{nullptr};
+    DrawingView *m_view{nullptr};
+    LayerManager *m_layerManager{nullptr};
     
     // 标签页切换处理
     void onCurrentPanelChanged(int index);

@@ -4,6 +4,7 @@
 #include <QString>
 #include <QPainterPath>
 #include <QVector>
+#include <QtMath>
 
 /**
  * 高性能SVG路径解析器

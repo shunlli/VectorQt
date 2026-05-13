@@ -1,6 +1,7 @@
 #include <QStringList>
 #include <QRegularExpression>
 #include <QDebug>
+#include <QtMath>
 #include "svgtransformmanager.h"
 #include "svgstreamhandler.h"
 #include "drawing-shape.h"

@@ -1,5 +1,6 @@
 #include <QMenuBar>
 #include <QClipboard>
+#include <QDebug>
 #include <QApplication>
 #include <QMimeData>
 #include <QMenu>
